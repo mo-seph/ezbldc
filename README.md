@@ -173,3 +173,21 @@ A few comments and schematic notes mention a "Node" board and a
 "Central". These are other boards in the system this one was built for:
 an earlier I2C peripheral board whose outline, mounting holes and
 connector positions this board copies, and the I2C bus controller.
+
+## Licence
+
+Copyright 2026 mo-seph.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-P
+v2. You may redistribute and modify this source and make products using
+it under the terms of the CERN-OHL-P v2 (https://cern.ch/cern-ohl).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable
+conditions.
+
+The full text is in [`LICENSE`](LICENSE). It covers everything in this
+repository: the design files, the fabrication files and the scripts.
+
+`SPDX-License-Identifier: CERN-OHL-P-2.0`
